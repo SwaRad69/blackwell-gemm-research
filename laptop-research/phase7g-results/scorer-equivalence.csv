@@ -1,0 +1,5 @@
+level,pool,workloads,rows,missing_values,tied_scores_beyond_first,predictions_exact,rankings_exact
+A,limited,46,890,0,16,True,True
+A,api,46,5386,0,848,True,True
+D,limited,46,890,230,4,True,True
+D,api,46,5386,250,466,True,True

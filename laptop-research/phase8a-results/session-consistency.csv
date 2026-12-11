@@ -1,0 +1,13 @@
+shape_id,input_hashes_same,union_ids_same,eligible_ids_same,selections_same
+m127-n1024-k1024,True,True,True,True
+m128-n384-k1536,True,True,True,True
+m1280-n3071-k512,True,True,True,False
+m144-n640-k640,True,True,True,False
+m16-n1536-k384,True,True,True,False
+m16-n2048-k2048,True,True,True,False
+m32-n768-k3072,True,True,True,True
+m32-n8192-k2048,True,True,True,True
+m48-n768-k3072,True,True,True,True
+m480-n3072-k768,True,True,True,True
+m480-n768-k768,True,True,True,True
+m768-n1536-k2048,True,True,True,False

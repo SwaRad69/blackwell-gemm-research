@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and its accompanying experimental data."
+type: software
+title: "Blackwell GEMM Research"
+authors:
+  - given-names: Swaroop
+    family-names: Hebbar K
+license: MIT
+repository-code: "https://github.com/SwaRad69/blackwell-gemm-research"
+abstract: "Single-device study of accumulation precision, power ceilings and cross-precision-assisted cuBLASLt selection on an NVIDIA RTX 5060 Laptop GPU. Includes development measurements, CPU replay and the frozen design of an incomplete final evaluation."
+keywords:
+  - GEMM
+  - cuBLASLt
+  - BF16
+  - autotuning
+  - reproducibility

@@ -1,0 +1,5 @@
+# Hashes bind exact bytes, including line endings on Windows.
+* -text
+*.png binary
+*.gz binary
+*.ubj binary

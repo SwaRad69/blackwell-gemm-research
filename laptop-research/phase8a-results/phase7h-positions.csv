@@ -1,0 +1,21 @@
+session,session_status,shape_id,phase7h_position,tag,status,detail,live_d_position,blob_sha256,completed_rounds,retimed_us
+A,complete,m128-n384-k1536,5,21.5.1.0.0.0.20.0.0,measured,all validation checks and five timing rounds completed,5,20137290e8376eafef27dc560ca8580123f0468493159151f2ee27af51eabe53,5,18.66499986499548
+A,complete,m16-n1536-k384,3,21.5.1.0.0.0.13.0.0,measured,all validation checks and five timing rounds completed,3,fae0be8669fb478c21da3dd7ef2f48aa1c71d956dd71fe73133c4fb065c492e1,5,5.087000085040927
+A,complete,m32-n768-k3072,3,21.5.1.0.0.0.20.0.0,measured,all validation checks and five timing rounds completed,3,20137290e8376eafef27dc560ca8580123f0468493159151f2ee27af51eabe53,5,17.400000244379044
+A,complete,m32-n8192-k2048,5,21.20.1.0.0.0.15.0.0,measured,all validation checks and five timing rounds completed,5,26c9050986c98cc6139b462af1adb2d25ad7823875695b36f24bcf4ddc8c568a,5,152.9970020055771
+A,complete,m48-n768-k3072,4,21.5.1.0.0.0.20.0.0,measured,all validation checks and five timing rounds completed,4,20137290e8376eafef27dc560ca8580123f0468493159151f2ee27af51eabe53,5,33.84399972856045
+A,complete,m480-n3072-k768,2,21.18.1.0.0.0.12.0.0,measured,all validation checks and five timing rounds completed,2,5234bcabdd06fca8c3232bce316ebce58261493b10302011cd654eca639bad9d,5,85.37999913096428
+A,complete,m480-n3072-k768,4,21.18.1.0.0.0.16.0.0,measured,all validation checks and five timing rounds completed,4,e30014edb64579df7c4f0ca23a0376498fb904f4ebddb688b34f3907c4fe050d,5,109.62699726223946
+A,complete,m480-n768-k768,3,21.21.1.0.0.0.10.0.0,measured,all validation checks and five timing rounds completed,3,572749061debd706434ca11e34da255ec826bb4145604c26da75da754e61aa86,5,22.796999663114548
+A,complete,m480-n768-k768,5,21.20.1.0.0.0.15.0.0,measured,all validation checks and five timing rounds completed,5,26c9050986c98cc6139b462af1adb2d25ad7823875695b36f24bcf4ddc8c568a,5,21.49400021880865
+A,complete,m768-n1536-k2048,4,21.21.1.0.0.0.10.0.0,measured,all validation checks and five timing rounds completed,4,572749061debd706434ca11e34da255ec826bb4145604c26da75da754e61aa86,5,154.898002743721
+B,complete,m128-n384-k1536,5,21.5.1.0.0.0.20.0.0,measured,all validation checks and five timing rounds completed,5,20137290e8376eafef27dc560ca8580123f0468493159151f2ee27af51eabe53,5,18.32200028002262
+B,complete,m16-n1536-k384,3,21.5.1.0.0.0.13.0.0,measured,all validation checks and five timing rounds completed,3,fae0be8669fb478c21da3dd7ef2f48aa1c71d956dd71fe73133c4fb065c492e1,5,6.376999896019697
+B,complete,m32-n768-k3072,3,21.5.1.0.0.0.20.0.0,measured,all validation checks and five timing rounds completed,3,20137290e8376eafef27dc560ca8580123f0468493159151f2ee27af51eabe53,5,16.995000652968884
+B,complete,m32-n8192-k2048,5,21.20.1.0.0.0.15.0.0,measured,all validation checks and five timing rounds completed,5,26c9050986c98cc6139b462af1adb2d25ad7823875695b36f24bcf4ddc8c568a,5,153.60300242900848
+B,complete,m48-n768-k3072,4,21.5.1.0.0.0.20.0.0,measured,all validation checks and five timing rounds completed,4,20137290e8376eafef27dc560ca8580123f0468493159151f2ee27af51eabe53,5,33.89200009405613
+B,complete,m480-n3072-k768,2,21.18.1.0.0.0.12.0.0,measured,all validation checks and five timing rounds completed,2,5234bcabdd06fca8c3232bce316ebce58261493b10302011cd654eca639bad9d,5,86.34500205516815
+B,complete,m480-n3072-k768,4,21.18.1.0.0.0.16.0.0,measured,all validation checks and five timing rounds completed,4,e30014edb64579df7c4f0ca23a0376498fb904f4ebddb688b34f3907c4fe050d,5,103.1390018761158
+B,complete,m480-n768-k768,3,21.21.1.0.0.0.10.0.0,measured,all validation checks and five timing rounds completed,3,572749061debd706434ca11e34da255ec826bb4145604c26da75da754e61aa86,5,21.67200017720461
+B,complete,m480-n768-k768,5,21.20.1.0.0.0.15.0.0,measured,all validation checks and five timing rounds completed,5,26c9050986c98cc6139b462af1adb2d25ad7823875695b36f24bcf4ddc8c568a,5,22.06800039857626
+B,complete,m768-n1536-k2048,4,21.21.1.0.0.0.10.0.0,measured,all validation checks and five timing rounds completed,4,572749061debd706434ca11e34da255ec826bb4145604c26da75da754e61aa86,5,152.65600383281708

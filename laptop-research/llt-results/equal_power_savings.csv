@@ -1,0 +1,13 @@
+case,contract,mean_saving_us,ci_low_us,ci_high_us
+decode32,validated,0.0,0.0,0.0
+decode32,full_reduction,0.0,0.0,0.0
+decode32_bf16,validated,0.0,0.0,0.0
+decode32_bf16,full_reduction,0.0,0.0,0.0
+mid128_bf16,validated,0.0,0.0,0.0
+mid128_bf16,full_reduction,0.0,0.0,0.0
+mid128_fp16,validated,0.0,0.0,0.0
+mid128_fp16,full_reduction,0.0,0.0,0.0
+square_bf16,validated,0.0,0.0,0.0
+square_bf16,full_reduction,0.0,0.0,0.0
+square_fp16,validated,0.0,0.0,0.0
+square_fp16,full_reduction,0.0,0.0,0.0

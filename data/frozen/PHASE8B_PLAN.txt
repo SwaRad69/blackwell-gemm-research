@@ -1,0 +1,71 @@
+# Phase 8B protected evaluation preparation
+
+**Ready for CPU verification and separate human authorization.** Phase 8A supported native + FP16 peer proposals ordered by the frozen BF16 tuple prior at K=5. It reached 10/12 within 5% in both development sessions and selected the full-search early winner on 11/12 shapes in each. Its projected cached-wall advantage over exact vendor at 10,000 uses held on 3/12 and 4/12 shapes, with just one shape in common. Native order and XGBoost D missed their original acceptance criteria. Phase 8B tests the prior against exact NVIDIA default and full strict union, with an untuned native comparator where needed for strict arithmetic. [Phase 8A analysis](PHASE8A_RESULTS.md) · [Acceptance receipt](phase8a-results/acceptance.json) · [Reproduction verification](phase8a-results/reproduction-verification.json)
+
+The protected cohort remains the 40 frozen Phase 7B final-test shapes. Metadata identifies 12 legacy Phase 7A test shapes and 28 added shapes. Both sessions will collect all 40 afresh using the same BF16 execution and query-only FP16 proposal contract. No archived protected timings are inputs. The legacy designation is a reporting label only. The original Phase 8A preflight anchor is an existing readiness control outside final scoring. [Reserved manifest](raw/phase7b-final/manifest.json) · [Phase 7B coverage record](PHASE7B.md)
+
+The engineering target is ≥32/40 within 5% of the strict finite-pool best in each session. Independently timed, counterbalanced preparation and one reversed repeat pass address the first-arm latency spikes seen in Phase 8A. Cold process costs, preflight preparation and the first FP16 query are retained separately. Twelve interleaved direct/cache pairs of eight calls per mode replace the single four-call comparison. The protocol specifies exact arithmetic comparators, selection, validation, cost and statistical methods. [Frozen protocol](PHASE8B_PROTOCOL.md) · [Frozen lock](phase8b-lock.json)
+
+## CPU review
+
+Run from the repository root in PowerShell. Use the Python 3.12.7 environment from the pinned hardware contract. The verification and tests use the reserved manifest and design metadata. The optional lock replay generates operands on CPU with the archived PyTorch build and checks the new lock byte for byte.
+
+```powershell
+python -B laptop-research/phase8b.py verify
+if ($LASTEXITCODE -ne 0) { throw 'Phase 8B protocol verification failed' }
+python -B -m unittest discover -s laptop-research -p 'test_phase8b.py' -v
+if ($LASTEXITCODE -ne 0) { throw 'Phase 8B CPU tests failed' }
+
+$phase8bReplay = Join-Path '.venv' ("phase8b-lock-replay-{0}.json" -f ([guid]::NewGuid()))
+python -B laptop-research/phase8b.py freeze --output $phase8bReplay
+if ($LASTEXITCODE -ne 0) { throw 'Phase 8B CPU lock replay failed' }
+if ((Get-FileHash -Algorithm SHA256 $phase8bReplay).Hash -ne
+    (Get-FileHash -Algorithm SHA256 'laptop-research/phase8b-lock.json').Hash) {
+    throw 'The replay differs from the frozen lock'
+}
+```
+
+## Separately authorized execution
+
+Review the frozen protocol, the original Phase 7B 80 °C stop and both Phase 8A restorations. Use the original laptop and archived stack on AC with saver off and the verified Balanced scheme. Confirm a cool, idle machine and the original Performance mode, remembered GPU100 and 115 W current/requested. The collector acquires both shared locks and applies its own admission and preflight checks. Authorize each live session explicitly. A failed attempt is recorded under the protected root and ends automatic collection. Review the latch, receipts and shared restoration journal if the collector stops. [Archived 80 °C stop](raw/phase7b-safety-stop.json) · [Phase 8A restoration receipt](phase8a-results/verification.json)
+
+### Session A
+
+Enter the named operator and this exact acknowledgment when prompted.
+
+> I reviewed the frozen Phase 8B protocol, the archived 80 C stop, and the Phase 8A restoration evidence. I authorize one protected Phase 8B session.
+
+```powershell
+$phase8bOperator = Read-Host 'Session A operator name'
+$phase8bAck = Read-Host 'Enter the exact Phase 8B acknowledgment'
+python -B laptop-research/phase8b.py authorize A --operator $phase8bOperator --acknowledgment $phase8bAck
+if ($LASTEXITCODE -ne 0) { throw 'Session A authorization failed' }
+python -B laptop-research/phase8b.py collect A
+if ($LASTEXITCODE -ne 0) { throw 'Session A stopped. Review the protected latch and recovery journal.' }
+python -B laptop-research/phase8b.py verify-session A
+if ($LASTEXITCODE -ne 0) { throw 'Session A evidence failed verification' }
+```
+
+### Session B
+
+After A independently verifies, repeat the operating-condition review. Enter the named operator and exact acknowledgment anew. The B authorization additionally binds the verified A receipt SHA-256.
+
+```powershell
+$phase8bOperator = Read-Host 'Session B operator name'
+$phase8bAck = Read-Host 'Enter the exact Phase 8B acknowledgment'
+python -B laptop-research/phase8b.py authorize B --operator $phase8bOperator --acknowledgment $phase8bAck
+if ($LASTEXITCODE -ne 0) { throw 'Session B authorization failed' }
+python -B laptop-research/phase8b.py collect B
+if ($LASTEXITCODE -ne 0) { throw 'Session B stopped. Review the protected latch and recovery journal.' }
+python -B laptop-research/phase8b.py verify-session B
+if ($LASTEXITCODE -ne 0) { throw 'Session B evidence failed verification' }
+```
+
+Authorization files go under `.venv`. New protected receipts go under `laptop-research/raw/phase8b-protected`. Once both new sessions verify and protected scoring is in scope, this separate CPU command applies the frozen analysis and writes a new output directory.
+
+```powershell
+python -B laptop-research/phase8b.py analyze --output laptop-research/phase8b-protected-results
+if ($LASTEXITCODE -ne 0) { throw 'Phase 8B analysis failed verification' }
+```
+
+Preparation ends with the frozen protocol and CPU verification. The next action is human review, followed by explicit Session A authorization if approved.

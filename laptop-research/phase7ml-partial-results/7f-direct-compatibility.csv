@@ -1,0 +1,5 @@
+direction,method,workload_count,api_valid,measured_limited,checked_unmeasured,measured_outside_limited,validation_rejected,unproposed,incompatible_or_workspace,median_penalty,p95_penalty,worst_penalty
+bf16_to_fp16,direct_source_model,23,23,21,2,0,0,0,0,0.14346591303744094,0.5952492667288307,0.8854407586523094
+bf16_to_fp16,direct_source_measured,23,23,21,2,0,0,0,0,0.0,0.17314426669081961,0.4056066750952769
+fp16_to_bf16,direct_source_model,23,19,18,1,0,0,0,4,0.06745145634936878,0.5986530053688088,1.0809723648150245
+fp16_to_bf16,direct_source_measured,23,20,20,0,0,0,0,3,0.0,0.10695266789464533,0.11155602305200918

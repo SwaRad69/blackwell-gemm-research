@@ -1,0 +1,9 @@
+trace,cache,accesses,shapes,distinct_shape_input_keys,structural_hits,validated_reuses,unverified_hits,structural_hit_rate,validated_reuse_rate
+changing_inputs,G_exact_key,256,1,256,0,0,0,0.0,0.0
+changing_inputs,H_execution_key,256,1,256,255,0,255,0.99609375,0.0
+identical_inputs,G_exact_key,256,1,1,255,255,0,0.99609375,0.99609375
+identical_inputs,H_execution_key,256,1,1,255,255,0,0.99609375,0.99609375
+alternating_shapes,G_exact_key,256,2,2,254,254,0,0.9921875,0.9921875
+alternating_shapes,H_execution_key,256,2,2,254,254,0,0.9921875,0.9921875
+dynamic_dimensions,G_exact_key,256,23,210,46,46,0,0.1796875,0.1796875
+dynamic_dimensions,H_execution_key,256,23,210,233,46,187,0.91015625,0.1796875
